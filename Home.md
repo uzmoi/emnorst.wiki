@@ -22,7 +22,7 @@ BigIntが使える以外ビルドインオブジェクトと同じ。
 ### rei.math.fibonacci
 フィボナッチ数列を返すES6ジェネレーター。  
 引数は打ち止め回数。指定しない場合Infinity。  
-無限に照れエータなので注意。
+無限イテレーターなので注意。
 
 ```javascript
 for(const fibonacci of rei.math.fibonacci(10)){
